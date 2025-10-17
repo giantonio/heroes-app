@@ -1,0 +1,10 @@
+<h2 mat-dialog-title>Confirmar acción</h2>
+
+<mat-dialog-content>
+    {{ data.message }}
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+    <button mat-button (click)="cancel()">Cancelar</button>
+    <button mat-raised-button color="warn" (click)="confirm()">Aceptar</button>
+</mat-dialog-actions>

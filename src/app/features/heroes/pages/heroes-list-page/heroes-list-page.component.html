@@ -1,0 +1,20 @@
+<app-loader [show]="isLoading"></app-loader>
+<div class="page-container">
+    <h1>Lista de Héroes</h1>
+  
+    <div class="actions margen">
+      <button mat-raised-button color="primary" (click)="onCreate()">
+        <mat-icon>add</mat-icon> Nuevo Héroe
+      </button>
+    </div>
+    
+    <app-hero-filter
+      (filterChange)="onFilterChange($event)"
+    ></app-hero-filter>
+  
+    <app-heroes-list
+      [heroes]="heroes"
+      (edit)="onEdit($event)"
+      (delete)="onDelete($event)">
+    </app-heroes-list>
+  </div>

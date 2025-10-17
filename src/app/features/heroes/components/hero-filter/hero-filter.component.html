@@ -1,0 +1,7 @@
+<mat-form-field appearance="outline" class="w-full">
+    <mat-label>Buscar héroe</mat-label>
+    <input matInput type="text" [formControl]="searchControl" placeholder="Introduce un nombre" />
+    <button *ngIf="searchControl.value" matSuffix mat-icon-button aria-label="Clear" (click)="searchControl.setValue('')">
+      <mat-icon>close</mat-icon>
+    </button>
+</mat-form-field>

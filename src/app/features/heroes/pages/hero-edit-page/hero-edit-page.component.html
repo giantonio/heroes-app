@@ -1,0 +1,9 @@
+<div class="page-container">
+  <h1>{{ hero ? 'Editar Héroe' : 'Nuevo Héroe' }}</h1>
+
+  <app-hero-form
+    [hero]="hero"
+    (save)="onSave($event)">
+  </app-hero-form>
+</div>  
+  
